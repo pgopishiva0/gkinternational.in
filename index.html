@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GK International | Global Jobs & Study Consultancy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff;
+color:#111;
+line-height:1.6;
+}
+
+form label{
+display:block;
+margin-top:15px;
+font-weight:500;
+}
+
+form input, form select, form textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ddd;
+border-radius:4px;
+}
+
+form select{
+background:white;
+}
+
+form textarea{
+height:100px;
+resize:none;
+}
+
+form button{
+margin-top:20px;
+}
+
+header{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:transparent;
+z-index:1000;
+}
+
+.card img{
+height:160px;
+object-fit:cover;
+}
+
+.logo img{
+height:130px;   /* Bigger */
+object-fit:contain;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#C9A227;
+}
+
+.hero{
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("hero.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:150px 10%;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#C9A227;
+}
+
+.hero p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:#C9A227;
+color:white;
+text-decoration:none;
+border-radius:4px;
+margin-top:25px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#a8841c;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.section p{
+max-width:700px;
+margin:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+border:1px solid #eee;
+padding:20px;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+border-color:#C9A227;
+transform:translateY(-5px);
+}
+
+.contact strong{
+color:#C9A227;
+}
+
+.contact p{
+margin:8px 0;
+}
+
+.contact{
+background:#111;
+color:white;
+padding:80px 10%;
+text-align:center;
+}
+
+.contact input, .contact textarea{
+width:100%;
+max-width:500px;
+padding:12px;
+margin:10px auto;
+display:block;
+border:none;
+border-radius:4px;
+}
+
+.contact button{
+padding:12px 25px;
+background:#C9A227;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:4px;
+}
+
+.contact button:hover{
+background:#a8841c;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+    <img src="logo.png" alt="GK International Logo" style="height:50px;">
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="jobs.html">Jobs Abroad</a>
+<a href="study.html">Study Abroad</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>Your Gateway to <span>Global Careers & Education</span></h1>
+<p>Trusted Consultancy for Gulf Jobs, UK Care Work, Europe Employment, Canada & UK Study Visas.</p>
+<a href="#contact" class="btn">Book Free Consultation</a>
+</section>
+
+<section id="jobs" class="section">
+<h2>Work Abroad Opportunities</h2>
+<p>Verified overseas job placements with complete visa support.</p>
+<div class="grid">
+
+<div class="card">
+<img src="gulf.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Gulf Countries</h3>
+<p>Skilled & Semi-Skilled Jobs with visa processing.</p>
+</div>
+
+<div class="card">
+<img src="uk.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>UK Care Workers</h3>
+<p>Health & Social Care Jobs with Skilled Worker Visa.</p>
+</div>
+
+<div class="card">
+<img src="europe.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Europe Jobs</h3>
+<p>Blue-collar & hospitality placements.</p>
+</div>
+
+<div class="card">
+<img src="singapore.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Singapore</h3>
+<p>Work permits & employer sponsorship.</p>
+</div>
+
+<div class="card">
+<img src="malaysia.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Malaysia</h3>
+<p>Job placements with visa support.</p>
+</div>
+
+</div>
+<div class="card"><h3>UK Care Workers</h3><p>Health & Social Care Jobs with Skilled Worker Visa.</p></div>
+<div class="card"><h3>Europe Jobs</h3><p>Blue-collar & hospitality placements.</p></div>
+<div class="card"><h3>Singapore & Malaysia</h3><p>Work permits & employer sponsorship.</p></div>
+</div>
+</section>
+
+<section id="study" class="section">
+<h2>Study Abroad Admission Form</h2>
+<p>Fill the form below and our team will contact you shortly.</p>
+
+<form style="max-width:700px;margin:40px auto;text-align:left;">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter your phone number" required>
+
+<label>Select Preferred Country</label>
+<select required>
+<option value="">-- Select Country --</option>
+<option>United Kingdom</option>
+<option>Canada</option>
+<option>Germany</option>
+<option>France</option>
+<option>Italy</option>
+<option>Singapore</option>
+<option>Malaysia</option>
+<option>Europe</option>
+</select>
+
+<label>Course Level</label>
+<select required>
+<option value="">-- Select Course Level --</option>
+<option>Diploma</option>
+<option>Bachelor's Degree</option>
+<option>Master's Degree</option>
+<option>MBA</option>
+<option>PhD</option>
+</select>
+
+<label>Preferred Intake</label>
+<select required>
+<option value="">-- Select Intake --</option>
+<option>January 2026</option>
+<option>May 2026</option>
+<option>September 2026</option>
+<option>January 2027</option>
+</select>
+
+<label>IELTS / English Test Status</label>
+<select>
+<option>Not Taken</option>
+<option>Planning to Take</option>
+<option>Completed</option>
+</select>
+
+<label>Additional Message</label>
+<textarea placeholder="Write your message here"></textarea>
+
+<button type="submit" class="btn">Submit Application</button>
+
+</form>
+</section><h2>Study Abroad Programs</h2>
+<p>Complete admission & visa guidance for international education.</p>
+<div class="grid">
+
+<div class="card">
+<img src="uk.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>United Kingdom</h3>
+<p>Top universities & scholarship assistance.</p>
+</div>
+
+<div class="card">
+<img src="canada.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Canada</h3>
+<p>College & university admissions support.</p>
+</div>
+
+<div class="card">
+<img src="europe.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Europe</h3>
+<p>Affordable public universities.</p>
+</div>
+
+<div class="card">
+<img src="malaysia.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Malaysia</h3>
+<p>Diploma & Degree programs.</p>
+</div>
+
+<div class="card">
+<img src="singapore.jpg" style="width:100%;border-radius:5px;margin-bottom:15px;">
+<h3>Singapore</h3>
+<p>International diploma programs.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact GK International</h2>
+<p>Your trusted partner for global careers & education.</p>
+
+<div style="margin:30px 0; font-size:18px; line-height:1.8;">
+<p><strong>📞 Phone:</strong> +91 86670 56400</p>
+<p><strong>💬 WhatsApp:</strong> +91 86670 56400</p>
+<p><strong>📧 Email:</strong> info@gkinternational.in</p>
+<p><strong>📍 Office Address:</strong> ZPHS Road, Konda Mallepally, Nalgonda, Telangana, India - 508 243.</p>
+<p><strong>🕒 Business Hours:</strong> Monday – Saturday | 10:30 AM – 5:30 PM</p>
+</div>
+
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="tel" placeholder="Phone Number" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Submit</button>
+</form>
+
+<div style="margin-top:40px;">
+<iframe 
+src="https://www.google.com/maps?q=ZPHS+Road,+Konda+Mallepally,+Nalgonda,+Telangana,+India&output=embed"
+width="100%" 
+height="300" 
+style="border:0; border-radius:8px;" 
+allowfullscreen="">
+</iframe>
+</div>
+
+</section>
+
+<footer>
+© 2026 GK International. All Rights Reserved.
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/91XXXXXXXXXX"
+style="position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:14px 20px;border-radius:50px;
+text-decoration:none;font-weight:bold;">
+Chat on WhatsApp
+</a>
+
+</body>
+</html>
